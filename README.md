@@ -1,5 +1,7 @@
 # Tip Fair
 
+**More info:** https://facilo.es/trabajos/tip-fair/
+
 **Share tips between your staff to the penny, in the Google Sheet you already use.** No more evenings with a calculator, and every share adds up exactly to what came in.
 
 Tip Fair is a Google Sheets add-on for pubs, restaurants, cafés and bars in Great Britain, Northern Ireland and Ireland. Made by [Facilo](https://facilo.es).
